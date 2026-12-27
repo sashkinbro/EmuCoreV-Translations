@@ -8,7 +8,7 @@ Every entry names a game, its title IDs, the language, the authors and **their o
 
 If you are an author and want an entry corrected, removed or turned into a one-press installation, open an [issue](https://github.com/sashkinbro/EmuCoreV-Translations/issues).
 
-The Ukrainian entries come from [PS Vita UA Hub](https://psvita.uagamehub.com/), the first list of English ones from [GameBrew](https://www.gamebrew.org/wiki/Category:Vita_game_translations). Thank you!
+The Ukrainian entries come from [PS Vita UA Hub](https://psvita.uagamehub.com/), the first list of English ones from [GameBrew](https://www.gamebrew.org/wiki/Category:Vita_game_translations), the Russian ones from the list of RealYoti on [4PDA](https://4pda.to/forum/index.php?showtopic=771459), many visual novels from [VNDB](https://vndb.org/). Thank you!
 
 ## Installing a translation in EmuCoreV
 
