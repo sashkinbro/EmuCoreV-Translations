@@ -1,33 +1,31 @@
-name: A translation / Переклад
-description: Add, correct or remove an entry of the catalogue · Додати, виправити або прибрати запис
+name: Add a translation
+description: Add, fix or remove a translation
 title: "[Game] language"
 body:
   - type: input
     id: game
-    attributes: { label: Game / Гра }
-    validations: { required: true }
-  - type: input
-    id: titles
-    attributes: { label: Title IDs and game version / ID та версія гри, placeholder: "PCSB00720 1.01, PCSE00597 1.01" }
+    attributes: { label: Game }
     validations: { required: true }
   - type: input
     id: language
-    attributes: { label: Language / Мова }
-    validations: { required: true }
-  - type: input
-    id: authors
-    attributes: { label: Authors / Автори }
+    attributes: { label: Language }
     validations: { required: true }
   - type: input
     id: page
-    attributes: { label: Page of the authors / Сторінка авторів, placeholder: "https://" }
+    attributes: { label: Link, placeholder: "https://" }
     validations: { required: true }
+  - type: input
+    id: titles
+    attributes: { label: Game ID and version, placeholder: "PCSB00720 1.01" }
+  - type: input
+    id: authors
+    attributes: { label: Who made it }
   - type: textarea
     id: notes
-    attributes: { label: What is translated, what the player has to know / Що перекладено, що треба знати гравцю }
+    attributes: { label: Anything the player should know }
   - type: checkboxes
     id: author
     attributes:
-      label: For authors / Для авторів
+      label: For authors
       options:
-        - label: I am an author and agree that the package is installed with one press in EmuCoreV / Я автор і згоден чи згодна на встановлення однією кнопкою в EmuCoreV
+        - label: I made this translation and I am fine with an Install button in EmuCoreV

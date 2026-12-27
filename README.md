@@ -1,28 +1,23 @@
 # EmuCoreV Translations
 
-The catalogue of fan translations of PS Vita games that [EmuCoreV](https://github.com/sashkinbro/EmuCoreV) shows in **Translations**. The app reads [`catalog.json`](catalog.json) from here, so a new translation appears in it without an update of the app.
+Fan translations of PS Vita games, all in one list. Every language, every translation we can find.
 
-[Українською](#українською)
+[EmuCoreV](https://github.com/sashkinbro/EmuCoreV) shows this list in **Translations**. New entries appear in the app on their own, no update needed.
 
-## What is in it
+**In the list now:** English, Chinese, Russian, Spanish, Ukrainian, Vietnamese, French, Korean, Turkish, Portuguese, Italian.
 
-Every entry names a game, its title IDs, the language, the authors and **their own page**. The translations belong to their authors. This repository holds links, not files: a package is put here for installation with one press only when its authors agree to that.
+## How to install
 
-If you are an author and want an entry corrected, removed or turned into a one-press installation, open an [issue](https://github.com/sashkinbro/EmuCoreV-Translations/issues).
+1. Hold a game in the library and choose **Translations**.
+2. Found one? Press **Install**, or open its page and download the archive.
+3. Downloaded it yourself? Choose **From a file** (ZIP, 7z, RAR) or **From a folder**.
+4. Start the game.
 
-The Ukrainian entries come from [PS Vita UA Hub](https://psvita.uagamehub.com/), the first list of English ones from [GameBrew](https://www.gamebrew.org/wiki/Category:Vita_game_translations). Thank you!
+The game's own files stay as they are. Turn the translation off and the game is back to normal.
 
-## Installing a translation in EmuCoreV
+## Know one that is missing?
 
-1. Hold a game in the library and choose **Translations**, or open **Translations** in the menu of the app.
-2. Press **Install** when the entry has it. Otherwise open the author's page, download the archive there and choose **From a file**.
-3. Start the game anew.
-
-An archive (ZIP, 7z, RAR) or a folder is recognised in the shapes authors use: `rePatch/<title ID>/…`, `<title ID>/…`, `app/…`, `patch/…`, `reAddcont/<title ID>/…`, or just the files as they lie in the game. The files of the game are never changed: switch the translation off and the game is as before.
-
-## Adding an entry
-
-Add an object to `translations` in `catalog.json` and open a pull request, or open an issue with the same facts.
+Open an [issue](https://github.com/sashkinbro/EmuCoreV-Translations/issues/new/choose) with a link, or add it to `catalog.json` and send a pull request:
 
 ```json
 {
@@ -32,39 +27,23 @@ Add an object to `translations` in `catalog.json` and open a pull request, or op
   "titles": [{ "id": "PCSB00720", "version": "01.01" }],
   "version": "1.0.0",
   "authors": "Who made it",
-  "page": "https://the.page/of/the/authors",
-  "source": "Where the entry comes from",
+  "page": "https://page-of-the-translation",
   "content": ["text", "images"],
-  "notes": { "en": "Set the system language to English.", "uk": "Мова системи: English." },
-  "file": { "url": "https://…/titan-souls-uk.zip", "size": 123456, "sha256": "…" }
+  "notes": { "en": "Set the system language to English." }
 }
 ```
 
-| Field | |
-|---|---|
-| `id` | Letters, digits, `-` and `_`; never changes, the app knows an installed translation by it |
-| `game` | The title of the game in English |
-| `language` | A language tag: `uk`, `ru`, `en`, `fr`, `pt-BR`, `zh-Hans`… |
-| `titles` | Every release the translation is made for; `version` only when it needs that update of the game |
-| `version` | The version of the translation; a new one is offered as an update |
-| `authors`, `page` | Who made it and where they published it; `https` only |
-| `source` | Optional: the list the entry was taken from |
-| `content` | `text`, `images`, `voice`; `partial` when not everything is translated |
-| `notes` | Optional: what the player has to know, by language; English is the fallback |
-| `file` | Optional, **only with the consent of the authors**: a ZIP with `rePatch/<title ID>/…`, its size and SHA-256 |
+- `id`: any unique name, it never changes
+- `language`: `en`, `fr`, `uk`, `pt-BR`, `zh-Hans`…
+- `titles`: game IDs, and the game version if it matters
+- `content`: `text`, `images`, `voice`, and `partial` if it is not finished
+- `notes`: optional, what the player should know
+- `file`: optional, for the **Install** button: `{ "url": "…", "size": 123, "sha256": "…" }`, a ZIP with `rePatch/<game ID>/…`
 
-Not accepted: files of games, links to pirated games, translations of games for adults only.
+Check the file with `python tools/check.py`.
 
-`python tools/check.py` checks the file.
+## Authors
 
-## Українською
+All credit goes to the people who made these translations. The list links to their pages; the **Install** button is added when the author is fine with it. Want something changed or removed? Open an issue.
 
-Каталог фанатських перекладів ігор PS Vita для [EmuCoreV](https://github.com/sashkinbro/EmuCoreV). Додаток читає звідси [`catalog.json`](catalog.json), тож новий переклад з'являється в ньому без оновлення додатку.
-
-**Переклади належать їхнім авторам.** Тут лежать посилання на сторінки авторів, а не файли. Пакет для встановлення однією кнопкою додаємо лише зі згоди авторів. Якщо ви автор і хочете виправити запис, прибрати його чи дати встановлення однією кнопкою, відкрийте [issue](https://github.com/sashkinbro/EmuCoreV-Translations/issues).
-
-Українські записи взято з [PS Vita UA Hub](https://psvita.uagamehub.com/), перший список англійських з [GameBrew](https://www.gamebrew.org/wiki/Category:Vita_game_translations). Дякуємо!
-
-**Як встановити:** затисніть гру в бібліотеці й виберіть «Переклади». Якщо в записі є «Встановити», натисніть. Якщо ні, відкрийте сторінку автора, завантажте архів і виберіть «З файлу». Файли самої гри не змінюються, переклад можна будь-коли вимкнути.
-
-**Як додати переклад:** допишіть запис у `catalog.json` (поля описані в таблиці вище) і відкрийте pull request, або напишіть те саме в issue.
+Thanks to [PS Vita UA Hub](https://psvita.uagamehub.com/), [GameBrew](https://www.gamebrew.org/wiki/Category:Vita_game_translations) and [VNDB](https://vndb.org/).
