@@ -4,7 +4,7 @@ The catalogue of fan translations of PS Vita games that [EmuCoreV](https://githu
 
 ## What is in it
 
-Every entry names a game, its title IDs, the language, the authors and **their own page**. The translations belong to their authors. This repository holds links, not files: a package is put here for installation with one press only when its authors agree to that.
+Every entry names a game, its title IDs, the language, the authors and **their own page**. The translations belong to their authors. This repository holds links, not files. Where the authors publish a ready archive themselves, as a release on GitHub, the app takes it from there with one press and checks its SHA-256.
 
 If you are an author and want an entry corrected, removed or turned into a one-press installation, open an [issue](https://github.com/sashkinbro/EmuCoreV-Translations/issues).
 
